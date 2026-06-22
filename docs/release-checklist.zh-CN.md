@@ -1,6 +1,6 @@
 # 发布检查清单
 
-英文版：[release-checklist.md](release-checklist.md)。
+English documentation: [release-checklist.md](release-checklist.md).
 
 ## 源码树
 

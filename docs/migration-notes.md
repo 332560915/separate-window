@@ -1,6 +1,6 @@
 # MV2 to MV3 Migration Notes
 
-Chinese version: [migration-notes.zh-CN.md](migration-notes.zh-CN.md).
+中文文档： [migration-notes.zh-CN.md](migration-notes.zh-CN.md)。
 
 ## Goal
 

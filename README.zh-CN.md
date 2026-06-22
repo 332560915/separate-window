@@ -2,7 +2,7 @@
 
 这是 `Separate Window` Chrome 扩展的 Manifest V3 兼容改造工程。它保留原扩展的核心行为模型，并提供可以在 Chrome 开发者模式加载的 MV3 源码。
 
-英文说明见 [README.md](README.md)。
+English documentation: [README.md](README.md).
 
 ## 当前状态
 

@@ -4,7 +4,7 @@ Manifest V3 compatibility port of the Separate Window Chrome extension.
 
 Separate Window lets you select an element on a web page and move the current tab into a popup-style Chrome window, leaving the selected area visible through content-script page adjustments. This repository contains an MV3-compatible source tree that can be loaded in Chrome developer mode.
 
-Chinese documentation is available in [README.zh-CN.md](README.zh-CN.md).
+中文文档： [README.zh-CN.md](README.zh-CN.md)。
 
 ## Status
 

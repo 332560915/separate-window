@@ -1,6 +1,6 @@
 # 授权提醒
 
-英文版：[NOTICE.md](NOTICE.md)。
+English documentation: [NOTICE.md](NOTICE.md).
 
 原 Chrome 扩展 manifest 中列出的作者是 Belousov Alexandr。
 

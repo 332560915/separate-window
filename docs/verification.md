@@ -1,6 +1,6 @@
 # Verification Record
 
-Chinese version: [verification.zh-CN.md](verification.zh-CN.md).
+中文文档： [verification.zh-CN.md](verification.zh-CN.md)。
 
 ## Scope
 

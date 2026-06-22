@@ -1,6 +1,6 @@
 # 逆向工程报告
 
-英文版：[reverse-engineering.md](reverse-engineering.md)。
+English documentation: [reverse-engineering.md](reverse-engineering.md).
 
 ## 目标与范围
 

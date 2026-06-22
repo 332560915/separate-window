@@ -1,6 +1,6 @@
 # Release Checklist
 
-Chinese version: [release-checklist.zh-CN.md](release-checklist.zh-CN.md).
+中文文档： [release-checklist.zh-CN.md](release-checklist.zh-CN.md)。
 
 ## Source Tree
 

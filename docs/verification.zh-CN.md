@@ -1,6 +1,6 @@
 # 验证记录
 
-英文版：[verification.md](verification.md)。
+English documentation: [verification.md](verification.md).
 
 ## 范围
 

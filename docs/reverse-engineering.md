@@ -1,6 +1,6 @@
 # Reverse-Engineering Report
 
-Chinese version: [reverse-engineering.zh-CN.md](reverse-engineering.zh-CN.md).
+中文文档： [reverse-engineering.zh-CN.md](reverse-engineering.zh-CN.md)。
 
 ## Goal and Scope
 

@@ -1,6 +1,6 @@
 # MV2 到 MV3 迁移说明
 
-英文版：[migration-notes.md](migration-notes.md)。
+English documentation: [migration-notes.md](migration-notes.md).
 
 ## 目标
 

@@ -1,6 +1,6 @@
 # 变更日志
 
-英文版：[CHANGELOG.md](CHANGELOG.md)。
+English documentation: [CHANGELOG.md](CHANGELOG.md).
 
 ## 0.9.6 - 2026-06-22
 

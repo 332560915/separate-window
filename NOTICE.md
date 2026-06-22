@@ -1,6 +1,6 @@
 # Notice
 
-Chinese version: [NOTICE.zh-CN.md](NOTICE.zh-CN.md).
+中文文档： [NOTICE.zh-CN.md](NOTICE.zh-CN.md)。
 
 The original Chrome extension manifest lists the author as Belousov Alexandr.
 

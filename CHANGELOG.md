@@ -1,6 +1,6 @@
 # Changelog
 
-Chinese version: [CHANGELOG.zh-CN.md](CHANGELOG.zh-CN.md).
+中文文档： [CHANGELOG.zh-CN.md](CHANGELOG.zh-CN.md)。
 
 ## 0.9.6 - 2026-06-22
 
