@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.zip
+*.crx
+
+# Local scratch files and browser runtime data.
+temp/
+chrome-profile*/
+
+# OS/editor noise.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

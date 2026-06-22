@@ -1,0 +1,14 @@
+{
+  "name": "separate-window-mv3",
+  "version": "0.9.6",
+  "private": true,
+  "description": "Manifest V3 compatibility port of the Separate Window Chrome extension.",
+  "type": "module",
+  "scripts": {
+    "verify": "node scripts/verify-extension.mjs",
+    "package": "node scripts/package-extension.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
